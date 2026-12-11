@@ -17,10 +17,10 @@
 
 ### Corrigir os erros antigos do lint
 
-- [ ] `vite.config.js`: `'process' is not defined` (falta o ambiente Node na config do ESLint para este ficheiro)
-- [ ] `ui/card.jsx`: import do `React` por usar
-- [ ] `ui/badge.jsx` e `ui/button.jsx`: aviso do `react-refresh/only-export-components` (código gerado pelo shadcn: decidir se se corrige ou se se desliga a regra para `src/components/ui/`)
-- [ ] Fazer num commit à parte e confirmar que `npm run lint` passa sem erros
+- [x] `vite.config.js`: `'process' is not defined` (falta o ambiente Node na config do ESLint para este ficheiro)
+- [x] `ui/card.jsx`: import do `React` por usar
+- [x] `ui/badge.jsx` e `ui/button.jsx`: aviso do `react-refresh/only-export-components` (regra desligada só em `src/components/ui/`: código gerado pelo shadcn)
+- [x] Fazer numa branch e PR à parte e confirmar que `npm run lint` passa sem erros
 
 ### Deploy no Cloudflare Pages (sair da Raspberry)
 
