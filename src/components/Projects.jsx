@@ -33,6 +33,16 @@ function Projects() {
 		},
 		{
 			img: placeholderImage,
+			title: "Sesame",
+			description:
+				"Sign in to all my personal apps with one account.",
+			status: "in-progress",
+			technologies: ["Django", "OpenID Connect", "PostgreSQL", "Docker"],
+			github: null,
+			demo: null,
+		},
+		{
+			img: placeholderImage,
 			title: "Pawtrait",
 			description:
 				"Turn a photo into a graphite, ink or watercolour drawing, sketched stroke by stroke by a cat's paw.",
