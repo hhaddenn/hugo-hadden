@@ -11,6 +11,8 @@
 - [x] Adicionar o Pawtrait (React, Vite, Tailwind, Canvas API)
 - [x] Tirar o card placeholder "Recipe App": o whisk-taker e o stitch-happens só entram quando tiverem algo para mostrar
 - [ ] Screenshots reais em `src/assets/` para substituir o placeholder (o Pawtrait a meio do desenho dá uma boa imagem)
+- [x] Adicionar o Sesame (`in-progress`, Django, OpenID Connect, PostgreSQL, Docker), com `github: null` enquanto o repo for privado e `demo: null` (é só por convite)
+- [ ] Quando o repo do Sesame abrir (depois da migração das contas da Finance e da revisão com o gitleaks), pôr o link do GitHub
 - [x] Testar com `npm run dev` e `npm run lint`
 
 ### Corrigir os erros antigos do lint
