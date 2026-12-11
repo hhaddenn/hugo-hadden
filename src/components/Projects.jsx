@@ -1,6 +1,8 @@
 import ProjectCard from "@/components/ProjectCard";
 import financeAppImage from "@/assets/FinanceApp.png";
-import placeholderImage from "@/assets/Placeholder.png";
+import ticktaskImage from "@/assets/Ticktask.png"
+import pawtraitImage from "@/assets/Pawtrait.png"
+import sesameImage from "@/assets/Sesame.png"
 
 function Projects() {
 	const projects = [
@@ -22,7 +24,7 @@ function Projects() {
 			demo: "https://finance.hugo-hadden.com",
 		},
 		{
-			img: placeholderImage,
+			img: ticktaskImage,
 			title: "Ticktask",
 			description:
 				"Manage your projects and tasks on a kanban board, and track the time spent on each one.",
@@ -32,7 +34,7 @@ function Projects() {
 			demo: null,
 		},
 		{
-			img: placeholderImage,
+			img: sesameImage,
 			title: "Sesame",
 			description:
 				"Sign in to all my personal apps with one account.",
@@ -42,7 +44,7 @@ function Projects() {
 			demo: null,
 		},
 		{
-			img: placeholderImage,
+			img: pawtraitImage,
 			title: "Pawtrait",
 			description:
 				"Turn a photo into a graphite, ink or watercolour drawing, sketched stroke by stroke by a cat's paw.",

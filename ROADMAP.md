@@ -10,7 +10,9 @@
 - [x] Adicionar o Ticktask (React, Django, PostgreSQL, Docker)
 - [x] Adicionar o Pawtrait (React, Vite, Tailwind, Canvas API)
 - [x] Tirar o card placeholder "Recipe App": o whisk-taker e o stitch-happens só entram quando tiverem algo para mostrar
-- [ ] Screenshots reais em `src/assets/` para substituir o placeholder (o Pawtrait a meio do desenho dá uma boa imagem)
+- [x] Screenshots reais em `src/assets/` para substituir o placeholder (Ticktask, Sesame e Pawtrait, a 1280 × 720 pelas DevTools)
+- [ ] Trocar o screenshot do Pawtrait (só mostra o ecrã de upload) por um com o desenho a encher o ecrã, de uma foto com um assunto claro (ex.: um animal)
+- [ ] Trocar o screenshot do Sesame quando o login deixar de mostrar o link "sign up" (o registo é só por convite)
 - [x] Adicionar o Sesame (`in-progress`, Django, OpenID Connect, PostgreSQL, Docker), com `github: null` enquanto o repo for privado e `demo: null` (é só por convite)
 - [ ] Quando o repo do Sesame abrir (depois da migração das contas da Finance e da revisão com o gitleaks), pôr o link do GitHub
 - [x] Testar com `npm run dev` e `npm run lint`
