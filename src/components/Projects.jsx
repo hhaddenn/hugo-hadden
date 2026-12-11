@@ -1,8 +1,8 @@
 import ProjectCard from "@/components/ProjectCard";
 import financeAppImage from "@/assets/FinanceApp.png";
-import ticktaskImage from "@/assets/Ticktask.png"
-import pawtraitImage from "@/assets/Pawtrait.png"
-import sesameImage from "@/assets/Sesame.png"
+import ticktaskImage from "@/assets/Ticktask.png";
+import pawtraitImage from "@/assets/Pawtrait.png";
+import sesameImage from "@/assets/Sesame.png";
 
 function Projects() {
 	const projects = [
@@ -36,8 +36,7 @@ function Projects() {
 		{
 			img: sesameImage,
 			title: "Sesame",
-			description:
-				"Sign in to all my personal apps with one account.",
+			description: "Sign in to all my personal apps with one account.",
 			status: "in-progress",
 			technologies: ["Django", "OpenID Connect", "PostgreSQL", "Docker"],
 			github: null,
